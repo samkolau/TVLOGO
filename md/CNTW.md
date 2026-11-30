@@ -23,7 +23,7 @@
 |MOMO|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/MOMO.png">|MOMOTV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/MOMOTV.png">|
 |MOMO亲子台|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/MOMO亲子台.png">|MTV台湾|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/MTV台湾.png">|
 |Pet Club(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Pet Club(台湾).png">|ROCK Action(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/ROCK Action(台湾).png">|
-|ROCK Entertainment(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/ROCK Entertainment(台湾).png">|ROCK Extreme(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/ROCK Extreme(台湾).png">|
+|ROCK Entertainment(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/ROCK Entertainment(台湾).png">|ROCK X Stream(台湾)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/ROCK X Stream(台湾).png">|
 |SBN全球财经|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/SBN全球财经.png">|Smart知识台|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/Smart知识台.png">|
 |TV5生活时尚|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/TV5生活时尚.png">|TVBS|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/TVBS.png">|
 |TVBS欢乐|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/TVBS欢乐.png">|TVBS精采|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNTW/TVBS精采.png">|
