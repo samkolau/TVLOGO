@@ -9,7 +9,7 @@
 |CCTV戏曲|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/CCTV戏曲.png">|CCTV娱乐|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/CCTV娱乐.png">|
 |Channel V|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Channel V.png">|CI罪案侦缉(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/CI罪案侦缉(香港).png">|
 |CMC中国电影(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/CMC中国电影(香港).png">|CN卡通(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/CN卡通(香港).png">|
-|Dreamworks(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Dreamworks(香港).png">|Fashion Box(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Fashion Box(香港).png">|
+|Dreamworks(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Dreamworks(香港).png">|Fashion TV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Fashion TV.png">|
 |Food Network(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Food Network(香港).png">|Global Trekker(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Global Trekker(香港).png">|
 |HBO(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/HBO(香港).png">|HBO家庭影院(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/HBO家庭影院(香港).png">|
 |HBO强档巨献(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/HBO强档巨献(香港).png">|HBO原创巨献(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/HBO原创巨献(香港).png">|
