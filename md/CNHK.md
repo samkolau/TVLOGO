@@ -100,3 +100,4 @@
 |亚太ONE综合|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/亚太ONE综合.png">|亚洲美食频道(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/亚洲美食频道(香港).png">|
 |阳光卫视|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/阳光卫视.png">|耀才财经|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/耀才财经.png">|
 |有线18台|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/有线18台.png">|长城精品|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/长城精品.png">|
+|Action Hollywood Movies(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Action Hollywood Movies(香港).png">|Rialto Classic Movies(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Rialto Classic Movies(香港).png">|
