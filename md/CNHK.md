@@ -2,7 +2,6 @@
 |频道名|台标图片|频道名|台标图片|
 |:---|:---:|:---|:---:|
 |Access eClutch(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Access eClutch(香港).png">|Action Hollywood Movies(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Action Hollywood Movies(香港).png">|
-|澳门莲花|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/澳门莲花.png">|澳门立法会|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/澳门立法会.png">||Access eClutch(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Access eClutch(香港).png">|Action Hollywood Movies(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Action Hollywood Movies(香港).png">|
 |BBC Earth(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/BBC Earth(香港).png">|BBC Lifestyle(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/BBC Lifestyle(香港).png">|
 |beIN Sports 1(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/beIN Sports 1(香港).png">|beIN Sports 2(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/beIN Sports 2(香港).png">|
 |beIN Sports 3(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/beIN Sports 3(香港).png">|beIN Sports 4(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/beIN Sports 4(香港).png">|
