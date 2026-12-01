@@ -112,3 +112,5 @@
 |News World(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/News World(香港).png">|The Indonesia Channel(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/The Indonesia Channel(香港).png">|
 |SeaVa Kids(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/SeaVa Kids(香港).png">|Motorvision(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Motorvision(香港).png">|
 |Access eClutch(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Access eClutch(香港).png">|eClutch Live 2(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/eClutch Live 2(香港).png">|
+|MyTV Super 直播8|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/MyTV Super 直播8.png">|Crema.TV(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Crema.TV(香港).png">|
+|SeaVa Asia(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/SeaVa Asia(香港).png">|
