@@ -43,6 +43,10 @@
 >
 【[印度](./md/IN.md)】  【[巴基斯坦](./md/PK.md)】  【[孟加拉](./md/BD.md)】  【[斯里兰卡](./md/LK.md)】
 >
+>国际
+>
+【[国际](./md/INT.md)】
+>
 >Adult
 >
 【[Adult](./md/CR.md)】
