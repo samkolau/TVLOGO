@@ -106,4 +106,6 @@
 |Wild Stuff(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Wild Stuff(香港).png">|that's 70s(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/that's 70s(香港).png">|
 |that's 80s(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/that's 80s(香港).png">|that's Rock(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/that's Rock(香港).png">|
 |that's 90s00s(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/that's 90s00s(香港).png">|Concerto(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Concerto(香港).png">|
-|Trace Urban(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Trace Urban(香港).png">|NewTV古装剧场(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV古装剧场(香港).png">|
+|Trace Urban(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/Trace Urban(香港).png">|NewTV古装(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV古装(香港).png">|
+|NewTV科教(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV科教(香港).png">|NewTV养生(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV养生(香港).png">|
+|NewTV功夫(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV功夫(香港).png">|NewTV古装(香港)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CNHK/NewTV古装(香港).png">|
