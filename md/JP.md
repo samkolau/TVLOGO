@@ -45,6 +45,7 @@
 |朝日放送6ABC|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/朝日放送6ABC.png">|刺激Strong TV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/刺激Strong TV.png">|
 |大阪电视台|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/大阪电视台.png">|地方赛马频道|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/地方赛马频道.png">|
 |钓鱼频道|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/钓鱼频道.png">|东京电视台|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/东京电视台.png">|
+|东视(テレ東)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/东视(テレ東).png">|
 |东映频道|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/东映频道.png">|动物星球日本|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/动物星球日本.png">|
 |读卖电视|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/读卖电视.png">|放送大学|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/放送大学.png">|
 |富士NEXT|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/富士NEXT.png">|富士ONE|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/富士ONE.png">|
