@@ -32,8 +32,8 @@
 |Shop Channel|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Shop Channel.png">|Site 7 TV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Site 7 TV.png">|
 |Sky Stage|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Sky Stage.png">|SkyA|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/SkyA.png">|
 |Space Shower Plus|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Space Shower Plus.png">|Space Shower TV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Space Shower TV.png">|
-|Sports Live Plus|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Sports Live Plus.png">|Star1|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star1.png">|
-|Star2|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star2.png">|Star3|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star3.png">|
+|Sports Live Plus|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Sports Live Plus.png">|Star1(合并至BS10 Premium)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star1.png">|
+|Star2(已停播)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star2.png">|Star3(已停播)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star3.png">|
 |Super Drama|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Super Drama.png">|TBS News|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS News.png">|
 |TBS1|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS1.png">|TBS2|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS2.png">|
 |The Cinema|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/The Cinema.png">|Tokyo MX1|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Tokyo MX1.png">|
