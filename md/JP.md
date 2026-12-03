@@ -34,7 +34,7 @@
 |Space Shower Plus|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Space Shower Plus.png">|Space Shower TV|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Space Shower TV.png">|
 |Sports Live Plus|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Sports Live Plus.png">|Star1(合并至BS10 Premium)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star1.png">|
 |Star2(已停播)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star2.png">|Star3(已停播)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Star3.png">|
-|Super Drama|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Super Drama.png">|TBS News|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS News.png">|
+|Super Drama(已停播)|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Super Drama.png">|TBS News|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS News.png">|
 |TBS1|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS1.png">|TBS2|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/TBS2.png">|
 |The Cinema|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/The Cinema.png">|Tokyo MX1|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Tokyo MX1.png">|
 |Tokyo MX2|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/Tokyo MX2.png">|WOWOW Cinema|<img src="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/JP/WOWOW Cinema.png">|
